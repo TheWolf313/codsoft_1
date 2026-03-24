@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">MD Soyab</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Personal Portfolio</p>
+          <h1>MD Soyab</h1>
+          <p class="tagline">Full Stack Developer | Java | AI/ML Enthusiast</p>
+          <p class="intro">
+            Creative and driven full stack developer with hands-on experience in building
+            responsive web applications using React.js, JavaScript, and modern UI frameworks.
+            Strong interest in data science and AI-driven systems.
+          </p>
+          <p class="intro intro-second">
+            I focus on building intuitive, high-performance digital products with clean design,
+            strong user experience, and scalable backend architecture.
+          </p>
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="gradient-panel"></div>
+          <span class="shape shape-lg"></span>
+          <span class="shape shape-md"></span>
+          <span class="shape shape-sm"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container section-card about-grid">
+        <div class="about-text">
+          <h2>About Me</h2>
+          <p>
+            I am a Computer Science student at MCKV Institute of Engineering with a CGPA of
+            8.8, passionate about full-stack development and intelligent systems.
+          </p>
+          <p>
+            My work spans web development, fintech-based applications, and AI/ML concepts
+            such as Generative AI, RAG, and LLMs. I enjoy solving real-world problems
+            through clean architecture and thoughtful UI design.
+          </p>
+          <p>
+            I am constantly learning and exploring new technologies, aiming to contribute
+            to impactful projects and grow as a developer.
+          </p>
+        </div>
+        <aside class="about-placeholder">
+          <h3>Profile Snapshot</h3>
+          <p>Full-stack and AI-focused builder with interest in scalable systems.</p>
+          <p>Focused on clean UI, strong architecture, and real-world impact.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="education section" id="education">
+      <div class="container section-card">
+        <div class="section-head">
+          <h2>Education</h2>
+        </div>
+        <div class="education-grid">
+          <article class="edu-card">
+            <h3>B.Tech in Computer Science</h3>
+            <p>MCKV Institute of Engineering, Kolkata</p>
+            <p><strong>CGPA:</strong> 8.9</p>
+          </article>
+          <article class="edu-card">
+            <h3>Class 12</h3>
+            <p>Rajkamal Saraswati Vidya Mandir</p>
+            <p><strong>Score:</strong> 86.3%</p>
+          </article>
+          <article class="edu-card">
+            <h3>Class 10</h3>
+            <p>De Nobili School</p>
+            <p><strong>Score:</strong> 90.1%</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <h2>Skills</h2>
+          <p>Technical stack structured for modern web and AI-focused development.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">Java</article>
+          <article class="skill-card">JavaScript</article>
+          <article class="skill-card">Python</article>
+          <article class="skill-card">HTML &amp; CSS</article>
+          <article class="skill-card">React.js</article>
+          <article class="skill-card">Node.js</article>
+          <article class="skill-card">Express.js</article>
+          <article class="skill-card">Bootstrap 5</article>
+          <article class="skill-card">MongoDB</article>
+          <article class="skill-card">SQL</article>
+          <article class="skill-card">Git &amp; GitHub</article>
+          <article class="skill-card">Linux</article>
+          <article class="skill-card">Generative AI</article>
+          <article class="skill-card">RAG &amp; LLMs</article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <h2>Projects</h2>
+          <p>Production-focused projects with practical backend and API experience.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Secure MERN Authentication</h3>
+            <p>Built a full-stack authentication system using MongoDB, Express.js, React, and Node.js. Implemented secure login with JWT authentication, password hashing, and protected API routes using middleware and MVC architecture.</p>
+            <a href="https://github.com/TheWolf313/mern-auth-system" class="btn btn-outline" target="_blank" rel="noopener noreferrer">View Project</a>
+          </article>
+          <article class="project-card">
+            <h3>Invest.io</h3>
+            <p>Developing a financial analysis platform for Nifty-100 companies. Implemented REST APIs to fetch 13 years of financial data including P&amp;L, Balance Sheet, and Cash Flow with a responsive UI and SQL-backed processing.</p>
+            <a href="https://github.com/TheWolf313/Invest.io" class="btn btn-outline" target="_blank" rel="noopener noreferrer">View Project</a>
+          </article>
+          <article class="project-card">
+            <h3>Exchange Rate Calculator</h3>
+            <p>A real-time currency converter that fetches live exchange rates from APIs. Designed a responsive and user-friendly interface supporting seamless usage across devices.</p>
+            <a href="https://github.com/TheWolf313/Exchange-Rate-Calculator" class="btn btn-outline" target="_blank" rel="noopener noreferrer">View Project</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="certifications section" id="certifications">
+      <div class="container section-card">
+        <div class="section-head">
+          <h2>Certifications</h2>
+          <p>
+            <a href="https://drive.google.com/drive/folders/1ZyDR4jkmNJbfCkzN9TQI9qDDnSkHCqSy" target="_blank" rel="noopener noreferrer">Verify Certificates</a>
+          </p>
+        </div>
+        <ul class="list-block">
+          <li>The Joy of Computing using Python - NPTEL</li>
+          <li>Fuzzy Mathematics - MCKVIE</li>
+          <li>Oracle Cloud Infrastructure Generative AI Professional</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="research section" id="research">
+      <div class="container section-card">
+        <div class="section-head">
+          <h2>Research Interests</h2>
+        </div>
+        <ul class="list-block">
+          <li>Multimodal Deepfake Detection</li>
+          <li>Agentic AI Systems for Digital Forensics</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="resume section" id="resume">
+      <div class="container resume-card">
+        <h2>Resume</h2>
+        <p>Download my latest resume to review my projects, skills, and experience.</p>
+        <a href="https://drive.google.com/file/d/1n1y2lEvwreNd46RqNOCTzLOK3B1SPNPy/view?usp=drivesdk" class="btn btn-resume" target="_blank" rel="noopener noreferrer">Download Resume</a>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container section-card contact-card">
+        <h2>Contact</h2>
+        <p>Let us connect for collaborations and opportunities.</p>
+        <div class="contact-list">
+          <p><strong>Email:</strong> itsmdsoyab18@gmail.com</p>
+          <p><strong>Phone:</strong> +91 8987622104</p>
+          <p><strong>Location:</strong> Dhanbad, Jharkhand, India</p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/TheWolf313" target="_blank" rel="noopener noreferrer">https://github.com/TheWolf313</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/md-soyab-69a174292" target="_blank" rel="noopener noreferrer">https://linkedin.com/in/md-soyab-69a174292</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 MD Soyab. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
